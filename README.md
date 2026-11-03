@@ -22,6 +22,7 @@ No names, no transcripts, no audio and no consent forms go in this repository.
 | `04_analytic_log` | A dated record of decisions, such as merging or renaming codes. |
 | `05_instruments` | The interview guide used in the study. |
 | `06_figures_tables` | Tables and figures used in the report. |
+| `07_example_dataset` | An invented Excel dataset you can download and practise with. |
 
 ## How a reader uses this
 
