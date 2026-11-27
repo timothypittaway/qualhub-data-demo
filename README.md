@@ -50,5 +50,5 @@ Do not upload QDPX project files. They include your source documents.
 ## Support
 
 Qualitative Analysis Software Hub, SRUC
-Timothy Pittaway, certified ATLAS.ti trainer
+Dr Timothy Pittaway, certified ATLAS.ti trainer
 timothy.pittaway@sruc.ac.uk
